@@ -1,0 +1,7 @@
+C:\Users\howly\source\repos\PR_13\PR_13\bin\Debug\PR_13.exe.config
+C:\Users\howly\source\repos\PR_13\PR_13\bin\Debug\PR_13.exe
+C:\Users\howly\source\repos\PR_13\PR_13\bin\Debug\PR_13.pdb
+C:\Users\howly\source\repos\PR_13\PR_13\obj\Debug\PR_13.csproj.AssemblyReference.cache
+C:\Users\howly\source\repos\PR_13\PR_13\obj\Debug\PR_13.csproj.CoreCompileInputs.cache
+C:\Users\howly\source\repos\PR_13\PR_13\obj\Debug\PR_13.exe
+C:\Users\howly\source\repos\PR_13\PR_13\obj\Debug\PR_13.pdb
